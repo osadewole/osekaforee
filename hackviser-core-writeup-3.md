@@ -67,3 +67,4 @@ A protocol is a set of rules determining how data is handled during communicatio
 
 There are other key concepts too, such as subnetting and VLANs, both important for getting
 the most out of networks.
+With subnetting, there is FLSM and VLSM but VSLM is preferred because the subnets can be tailored to meet specific needs.
